@@ -1,1 +1,1 @@
-# AI Training Week 1 - Version A
+# AI Training Week 1 - Final
